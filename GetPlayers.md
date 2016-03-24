@@ -1,5 +1,3 @@
-## GetPlayers Message
-
 ### Overview
 Gets a list of players
 
