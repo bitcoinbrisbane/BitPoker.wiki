@@ -6,3 +6,10 @@ Messages are sent and received from client to client.  A centralised API and "bl
 * GetPlayers
 * GetTables
 * GetTable(Table ID)
+* BuyIn
+
+Game play message are called actions.  In Holdem, the following Enums are valid.
+* CALL
+* BET
+* RAISE
+* FOLD
