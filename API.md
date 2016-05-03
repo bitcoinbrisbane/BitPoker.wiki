@@ -3,4 +3,8 @@ I have built an Stub API for users to test their clients against. There are two 
 
 ## API Specific
 
-## API Endpoints
+## Mock Client Endpoints
+
+### Table
+These messages related to tables.
+
