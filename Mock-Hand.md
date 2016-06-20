@@ -1,5 +1,3 @@
-# Mock hand
-
 When calling the API with the hand id ... the following game will be returned.  This will allow developers to develop against a know endpoint (stub).
 
 It is a heads up hand between Alice and Bob.
